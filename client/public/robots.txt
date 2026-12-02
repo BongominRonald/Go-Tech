@@ -1,12 +1,8 @@
-# =========================================================================
-# Go-Tech Solutions — Robots.txt for Search Engine Optimization
-# https://go-tech-solutions.vercel.app/
-# =========================================================================
+# Go-Tech Solutions — https://go-tech-solutions.vercel.app
+# Allow all crawlers to index the public site.
 
 User-agent: *
 Allow: /
 Disallow: /api/
 
-# Sitemaps
 Sitemap: https://go-tech-solutions.vercel.app/sitemap.xml
-Host: https://go-tech-solutions.vercel.app

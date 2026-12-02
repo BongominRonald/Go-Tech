@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { site, whatsappLink } from '../data/site.js'
+import { buildPageSchema, pageImage, pageUrl, seoPages, siteUrl } from '../data/seo.js'
 import { WhatsAppIcon } from './icons.jsx'
 
 const words = [site.wordmark, 'DESIGN', 'BUILD', 'SHIP']
@@ -58,68 +59,57 @@ export function ScrollManager() {
   return null
 }
 
-const pageMeta = {
-  '/': {
-    title: `${site.name} — ${site.tagline} | Software & Graphic Design in Uganda`,
-    desc: 'Go-Tech Solutions crafts premium software, high-performance web applications, digital tools, and brand identity graphics in Uganda with fixed UGX quotes and written timelines.',
-    canonical: 'https://go-tech-solutions.vercel.app/',
-  },
-  '/samples': {
-    title: `Live Samples & Portfolio — ${site.name} Solutions`,
-    desc: 'Explore real-world software applications, e-commerce storefronts, and brand design projects built and shipped by Go-Tech Solutions in Uganda and East Africa.',
-    canonical: 'https://go-tech-solutions.vercel.app/samples',
-  },
-  '/about': {
-    title: `About Go-Tech Solutions — Software Engineering & Design Agency`,
-    desc: 'Learn about Go-Tech Solutions, our engineering philosophy, our founder Ronald Bongomin, and our mission to provide high-caliber software and branding in Uganda.',
-    canonical: 'https://go-tech-solutions.vercel.app/about',
-  },
-  '/privacy': {
-    title: `Privacy Policy — ${site.name} Solutions`,
-    desc: 'Go-Tech Solutions privacy policy outlining our transparent data governance and client confidentiality principles.',
-    canonical: 'https://go-tech-solutions.vercel.app/privacy',
-  },
-  '/terms': {
-    title: `Terms of Service — ${site.name} Solutions`,
-    desc: 'Terms of service, delivery policies, and fixed-quote software guarantees from Go-Tech Solutions.',
-    canonical: 'https://go-tech-solutions.vercel.app/terms',
-  },
+function setMetaContent(selector, value) {
+  const el = document.querySelector(selector)
+  if (el) el.setAttribute('content', value)
 }
 
 export function TitleManager() {
   const { pathname } = useLocation()
 
   useEffect(() => {
-    const meta = pageMeta[pathname] || {
-      title: `Page Not Found — ${site.name}`,
-      desc: 'The requested page could not be found on Go-Tech Solutions.',
-      canonical: `https://go-tech-solutions.vercel.app${pathname}`,
+    const normalized = pathname.replace(/\/+$/, '') || '/'
+    const page = seoPages.find((entry) => entry.path === normalized)
+    const url = page ? pageUrl(page) : `${siteUrl}${pathname}`
+    const image = page ? pageImage(page) : `${siteUrl}/og-image.png`
+    const title = page ? page.title : `Page Not Found — ${site.name}`
+    const description = page
+      ? page.description
+      : 'The requested page could not be found on Go-Tech Solutions. Return to the homepage to explore our software and design services.'
+    const robots = page ? page.robots : 'noindex, nofollow'
+
+    document.title = title
+
+    setMetaContent('meta[name="description"]', description)
+    setMetaContent('meta[name="robots"]', robots)
+    setMetaContent('meta[name="googlebot"]', robots)
+    setMetaContent('meta[property="og:title"]', title)
+    setMetaContent('meta[property="og:description"]', description)
+    setMetaContent('meta[property="og:url"]', url)
+    setMetaContent('meta[property="og:image"]', image)
+    setMetaContent('meta[property="og:image:secure_url"]', image)
+    setMetaContent('meta[name="twitter:title"]', title)
+    setMetaContent('meta[name="twitter:description"]', description)
+    setMetaContent('meta[name="twitter:url"]', url)
+    setMetaContent('meta[name="twitter:image"]', image)
+
+    const canonicalTag = document.querySelector('link[rel="canonical"]')
+    if (canonicalTag) canonicalTag.setAttribute('href', url)
+
+    const schemaScript = document.querySelector('script[type="application/ld+json"][data-seo-page="true"]')
+    if (schemaScript) {
+      const schema = page
+        ? buildPageSchema(page)
+        : {
+            '@context': 'https://schema.org',
+            '@type': 'WebPage',
+            url,
+            name: title,
+            description,
+            isPartOf: { '@id': `${siteUrl}/#website` },
+          }
+      schemaScript.textContent = JSON.stringify(schema, null, 2)
     }
-
-    // Update document title
-    document.title = meta.title
-
-    // Update meta description
-    let descTag = document.querySelector('meta[name="description"]')
-    if (descTag) {
-      descTag.setAttribute('content', meta.desc)
-    }
-
-    // Update canonical link
-    let canonicalTag = document.querySelector('link[rel="canonical"]')
-    if (canonicalTag) {
-      canonicalTag.setAttribute('href', meta.canonical)
-    }
-
-    // Update Open Graph tags
-    let ogTitle = document.querySelector('meta[property="og:title"]')
-    if (ogTitle) ogTitle.setAttribute('content', meta.title)
-
-    let ogDesc = document.querySelector('meta[property="og:description"]')
-    if (ogDesc) ogDesc.setAttribute('content', meta.desc)
-
-    let ogUrl = document.querySelector('meta[property="og:url"]')
-    if (ogUrl) ogUrl.setAttribute('content', meta.canonical)
   }, [pathname])
 
   return null

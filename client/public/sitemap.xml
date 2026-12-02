@@ -4,26 +4,26 @@
         xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
-  <!-- Primary Landing Page -->
+  <!-- Home -->
   <url>
     <loc>https://go-tech-solutions.vercel.app/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Samples & Portfolio Page -->
+  <!-- Portfolio & live samples -->
   <url>
     <loc>https://go-tech-solutions.vercel.app/samples</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
-  <!-- About Go-Tech Page -->
+  <!-- About -->
   <url>
     <loc>https://go-tech-solutions.vercel.app/about</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -31,7 +31,7 @@
   <!-- Privacy Policy -->
   <url>
     <loc>https://go-tech-solutions.vercel.app/privacy</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
@@ -39,7 +39,7 @@
   <!-- Terms of Service -->
   <url>
     <loc>https://go-tech-solutions.vercel.app/terms</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

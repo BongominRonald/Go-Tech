@@ -12,6 +12,12 @@ dist
 dist-ssr
 *.local
 
+# Generated SEO route HTML (created by vite.config.js at build time)
+about.html
+samples.html
+privacy.html
+terms.html
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

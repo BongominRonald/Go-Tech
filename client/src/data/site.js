@@ -64,7 +64,7 @@ export const steps = [
 export const UGX_PER_USD = 3700
 
 export const pricing = [
-  { id: 'graphic', name: 'Graphic Design', desc: 'Digital logos, flyers, posters', price: 20000, timeline: '48 hours',
+  { id: 'graphic', name: 'Graphic Design', desc: 'Digital logos, flyers, posters', price: 25000, timeline: '48 hours',
     features: ['Digital logos', 'Flyers & posters', 'Social media graphics', 'Print-ready files', '2 revision rounds'], cta: 'Request a Design' },
   { id: 'seo', name: 'SEO Optimization', desc: 'Get found on Google, Maps and search', price: 100000, from: true, timeline: 'Per month',
     features: ['Keyword research', 'On-page SEO', 'Google Business Profile', 'Performance report', 'Local & international search'], cta: 'Get Found' },

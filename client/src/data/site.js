@@ -10,7 +10,6 @@ export const site = {
   phones: ['+256 774 120 185', '+256 759 343 570'],
   whatsapp: '256774120185',
   github: 'https://github.com/abonga029',
-  linkedin: 'https://www.linkedin.com/in/abonga029',
   behance: 'https://www.behance.net/bongominronald',
 }
 

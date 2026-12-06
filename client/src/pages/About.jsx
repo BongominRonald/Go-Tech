@@ -4,7 +4,7 @@ import { Reveal, SectionHead } from '../components/ui.jsx'
 import { site, whatsappLink } from '../data/site.js'
 import { LogoMark } from '../components/Logo.jsx'
 import { useContactModal } from '../components/ContactModal.jsx'
-import { WhatsAppIcon, GithubIcon, LinkedinIcon } from '../components/icons.jsx'
+import { WhatsAppIcon, GithubIcon } from '../components/icons.jsx'
 
 const values = [
   {
@@ -105,9 +105,6 @@ export default function About() {
                   </a>
                   <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                     <GithubIcon size={16} />
-                  </a>
-                  <a href={site.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <LinkedinIcon size={16} />
                   </a>
                 </div>
               </div>

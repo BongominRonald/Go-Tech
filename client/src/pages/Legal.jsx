@@ -30,7 +30,12 @@ export function Privacy() {
             You may contact us at any time to inspect, modify, or permanently delete any personal information we hold regarding you or your organization.
           </p>
 
-          <h2>5. Contact Us</h2>
+          <h2>5. Cookies &amp; Local Storage</h2>
+          <p>
+            We use a small number of essential cookies and local storage entries to keep the site working and remember your preferences, including your theme choice and cookie decision. We do not use advertising, analytics, or cross-site tracking cookies. You can review or change your choice at any time via the Cookie Settings link in the footer.
+          </p>
+
+          <h2>6. Contact Us</h2>
           <p>
             If you have any questions regarding this Privacy Policy, please reach us directly at <a href={`mailto:${site.email}`} style={{ color: 'var(--blue)' }}>{site.email}</a>.
           </p>

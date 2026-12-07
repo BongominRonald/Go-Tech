@@ -124,6 +124,14 @@ export default function Footer() {
             <Link to="/privacy">Privacy Policy</Link>
             <span className="foot-sep">·</span>
             <Link to="/terms">Terms of Service</Link>
+            <span className="foot-sep">·</span>
+            <button
+              type="button"
+              className="foot-cookie-btn"
+              onClick={() => window.dispatchEvent(new Event('gotech:cookie-settings'))}
+            >
+              Cookie Settings
+            </button>
           </nav>
         </div>
       </div>

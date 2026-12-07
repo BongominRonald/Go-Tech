@@ -5,6 +5,7 @@ import { ContactModalProvider } from './components/ContactModal.jsx'
 import { ThemeProvider } from './components/ThemeContext.jsx'
 import { SideRails, PageLoader, ScrollManager, TitleManager } from './components/Layout.jsx'
 import FloatingActionButton from './components/FloatingActionButton.jsx'
+import CookieConsent from './components/CookieConsent.jsx'
 
 import Home from './pages/Home.jsx'
 import Samples from './pages/Samples.jsx'
@@ -33,6 +34,7 @@ export default function App() {
         </main>
         <Footer />
         <FloatingActionButton />
+        <CookieConsent />
       </ContactModalProvider>
     </ThemeProvider>
   )

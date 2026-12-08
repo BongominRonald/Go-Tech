@@ -71,7 +71,7 @@ export const pricing = [
     features: ['One high-converting page', 'Mobile-first design', 'WhatsApp & call buttons', 'Google Maps setup', 'Full ownership'], cta: 'Get Started' },
   { id: 'standard', name: 'Custom Software', desc: '5–10 pages', price: 500000, timeline: '2–3 weeks', popular: true,
     features: ['5–10 pages', 'Custom design', 'Form + WhatsApp integration', 'Search setup', '2 weeks support'], cta: 'Get Started' },
-  { id: 'premium', name: 'Signature / E-commerce', desc: 'Online store with payments', price: 1300000, timeline: '3–6 weeks',
+  { id: 'premium', name: 'Signature / E-commerce', desc: 'Online store with payments', price: 1500000, timeline: '3–6 weeks',
     features: ['Up to 12 pages + blog', 'Brand refresh', 'Online store (MoMo + Airtel)', 'Analytics setup', '30 days support'], cta: 'Contact Us' },
 ]
 

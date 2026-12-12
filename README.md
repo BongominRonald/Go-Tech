@@ -8,8 +8,8 @@ Developed for **Bongomin Ronald** (Founder & Lead Developer, Mbarara, Uganda).
 
 ## 🚀 Live Projects Featured
 
-- **Executive Scents** — E-Commerce Perfume Brand & Storefront: [https://executive-scents.vercel.app](https://executive-scents.vercel.app)
-- **Khaye Tech** — Corporate IT & Digital Solutions: [https://khaye-tech.vercel.app](https://khaye-tech.vercel.app)
+- **Executive Scents** — E-Commerce Perfume Brand & Storefront: [https://executive-scents-proxy.abonga029.workers.dev](https://executive-scents-proxy.abonga029.workers.dev)
+- **Khaye Tech** — Corporate IT & Digital Solutions: [https://khaye-tech-proxy.abonga029.workers.dev](https://khaye-tech-proxy.abonga029.workers.dev)
 - **Shoe Haven** — Modern Footwear Store & Catalog: [https://shoe-haven-l5ny.vercel.app](https://shoe-haven-l5ny.vercel.app)
 - **BRX Agro Global** — Agricultural Import & Export Trading: [https://brx-agro-global-importacao-e-export.vercel.app](https://brx-agro-global-importacao-e-export.vercel.app)
 - **Internship Manager** — Academic & Corporate Internship Tracking: [https://internishipmanager.vercel.app](https://internishipmanager.vercel.app)
